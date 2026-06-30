@@ -1,3 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400;500;600;700&display=swap");
+
+:root {
+  --preset-prim1: #495e57;
+  --preset-prim2: #f4ce14;
+  --preset-sec1: #ee9972;
+  --preset-sec2: #fbdadd;
+  --preset-high1: #edefee;
+  --preset-high2: #333333;
+}
+
+body {
+  font-family: "Karla", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Markazi Text", serif;
+}
+
+.btn {
+  padding: 40px 10px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.p-btn {
+  background-color: (--preset-prim2);
+}
+
+.btn.s-btn {
+  background-color: (--preset-prim2);
+}
+
+.cta {
+  font-size: 24px;
+  font-weight: 500;
+}
+
 .page {
   display: flex;
   flex-direction: column;
@@ -5,4 +47,45 @@
 
 .page > * + * {
   margin-top: 8px;
+}
+
+header > nav > ul {
+  display: flex;
+  flex-direction: col;
+  list-style: none;
+}
+
+header > nav > ul > li {
+  margin-left: 8px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.card {
+  padding: 24px;
+  background-color: (--preset-prim2);
+  border-radius: 16px 16px 0 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.card .title {
+  font-size: 18pt;
+  font-weight: bold;
+  line-height: 1.5;
+  max-width: 65ch;
+}
+
+.card strong {
+  font-weight: 16pt;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 40pt;
 }
