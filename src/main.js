@@ -1,7 +1,11 @@
-import React from "react";
+import { Outlet } from "react-router-dom";
 
 const Main = () => {
-  return <main>Main</main>;
+  return (
+    <main>
+      <Outlet />
+    </main>
+  );
 };
 
 export default Main;
